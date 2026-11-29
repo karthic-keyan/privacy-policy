@@ -115,55 +115,130 @@
       font-size: 13px;
       text-align: center;
     }
+    a { color: #A5B4FC; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 13px;
+      background: rgba(255,255,255,0.06);
+      padding: 1px 6px;
+      border-radius: 6px;
+      word-break: break-all;
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <a href="/" class="back-nav">&larr; Back to all policies</a>
-    <span class="badge">100% Offline & Ad-Free</span>
+    <a href="https://karthic-keyan.github.io/privacy-policy/" class="back-nav">&larr; Back to all policies</a>
+    <span class="badge">On-Device &amp; Ad-Free</span>
     <h1>Privacy Policy</h1>
-    <div class="date">Effective Date: September 2026 &bull; DailyBite (com.dailybite.app) &bull; Published by k-Tech Innovation</div>
+    <div class="date">Last updated: November 29, 2026 &bull; DailyBite (com.dailybite.app) &bull; Published by k-Tech Innovation</div>
 
     <div class="highlight-card">
       <h3>Key Commitment to Your Privacy</h3>
-      <p>DailyBite does <strong>NOT</strong> collect, upload, share, or sell any of your personal information. The app is completely <strong>Ad-Free</strong>, runs <strong>100% Offline</strong>, and stores all user data exclusively on your device.</p>
+      <p>DailyBite does <strong>NOT</strong> collect, upload, share, or sell your personal information. There is no account, no advertising and no analytics. Everything you log, for every profile, is stored only on your device. The optional AI summaries are written on your phone, and your food data is never sent to anyone.</p>
     </div>
 
-    <h2>1. Summary & Core Principles</h2>
-    <p>DailyBite helps you track your meals and nutrition privately with local on-device SQLite storage.</p>
+    <h2>1. Summary</h2>
     <ul>
-      <li><strong>Zero Remote Data Collection:</strong> We do not operate user analytics or external logging servers.</li>
-      <li><strong>Local Processing:</strong> All application calculations and operations happen entirely within your local device CPU.</li>
-      <li><strong>No Account Required:</strong> You never need to submit an email address, password, or profile information to use DailyBite.</li>
+      <li><strong>No data collection:</strong> we do not run servers that receive your data, and the app contains no analytics, crash-reporting or advertising SDKs.</li>
+      <li><strong>No account:</strong> you never sign up or sign in. Profiles you create exist only on your device.</li>
+      <li><strong>On-device processing:</strong> calculations, insights and AI summaries all run on your phone.</li>
+      <li><strong>Limited internet use:</strong> the app connects to the internet only to check for app updates and, if you choose, to download the optional AI model (see section 5). Neither connection sends your logs or profiles.</li>
     </ul>
 
-    <h2>2. Information Handled Locally</h2>
-<p>DailyBite stores meal logs, nutrition estimates, and reminder schedules locally in a secure on-device SQLite database. No meal photos or eating habits are ever transmitted to the cloud.</p>
-<h2>3. Permissions Used</h2>
-<table>
-  <tr><th>Permission</th><th>Purpose</th></tr>
-  <tr><td>POST_NOTIFICATIONS</td><td>Used solely to deliver local, device-scheduled reminders for meal logging and hydration.</td></tr>
-</table>
-
-    <h2>Advertising & Tracking Declarations</h2>
-    <p>We strictly declare that DailyBite contains:</p>
+    <h2>2. Information Stored on Your Device</h2>
+    <p>DailyBite keeps the following in a local database on your phone, separately for each profile:</p>
     <ul>
-      <li><strong>NO Advertisements:</strong> Zero banner ads, video ads, or interstitial advertisements.</li>
-      <li><strong>NO Analytics SDKs:</strong> Zero tracking frameworks, third-party analytics libraries, or advertising identifiers.</li>
-      <li><strong>NO Data Monetization:</strong> We never harvest, aggregate, or sell your data.</li>
+      <li>Food and meal logs: food names, calories, protein, carbs, fat, meal type, date and time.</li>
+      <li>Weight entries, daily calorie and macro goals.</li>
+      <li>Favorite foods, saved meals and fasting sessions.</li>
+      <li>Profile names and colours, and app settings such as theme and reminder times.</li>
+      <li>AI summaries you have generated, saved so they can be shown again without re-running the model.</li>
+    </ul>
+    <p>DailyBite does not use your camera, photos, location, contacts or microphone.</p>
+
+    <h2>3. Profiles</h2>
+    <p>You can keep more than one profile in the app, for example for a family member. Your own profile is created first and cannot be removed.</p>
+    <ul>
+      <li>A profile holds only a name you choose, a colour and that person&rsquo;s goals and logs. You do not need to enter an email, phone number, date of birth or any other identifier.</li>
+      <li>Profiles are stored only on this device. They are not synced, shared or uploaded.</li>
+      <li>Profiles are not protected by a PIN. Anyone who can use your phone can open and switch between them.</li>
+      <li>If you track someone else, please get their permission first. If you create a profile for a child, you, as their parent or guardian, decide what is recorded.</li>
+      <li>Deleting a profile in Settings permanently deletes its logs, weights, favorites, saved meals, fasts and AI summaries from the app.</li>
     </ul>
 
-    <h2>Children's Privacy</h2>
-    <p>DailyBite does not collect any personal information from any user, including children under the age of 13. The application is completely safe for audiences of all ages.</p>
+    <h2>4. Optional On-Device AI Summaries</h2>
+    <p>DailyBite can write short weekly and monthly summaries of your eating habits using an AI model that runs entirely on your phone. This feature is <strong>off until you turn it on</strong> and is only offered on phones that can run it.</p>
+    <ul>
+      <li><strong>Model download:</strong> when you tap download in Settings, the app fetches Google&rsquo;s Gemma 3 1B model (about 585 MB) from our public GitHub repository, <code>github.com/k-Tech-innovation/dailybite-models</code>, using Android&rsquo;s download manager. As with any download, GitHub receives standard connection details such as your IP address and device type, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub&rsquo;s Privacy Statement</a>. Nothing about you or your food is sent with the request. The file is checked against a fixed checksum before it is used.</li>
+      <li><strong>Summaries stay on your device:</strong> the model runs locally. Your logs are given to it on your phone only and are never sent to us, to Google or to any other service.</li>
+      <li><strong>Removing it:</strong> you can delete the model in Settings at any time to free the storage.</li>
+      <li><strong>Accuracy:</strong> AI summaries can be wrong. They are general encouragement, not medical or dietary advice.</li>
+      <li><strong>Reporting a summary:</strong> the report option opens your own email app with the summary text filled in. Nothing is sent unless you choose to send that email.</li>
+      <li>Use of the model is subject to Google&rsquo;s <a href="https://ai.google.dev/gemma/terms">Gemma Terms of Use</a> and <a href="https://ai.google.dev/gemma/prohibited_use_policy">Prohibited Use Policy</a>.</li>
+    </ul>
 
-    <h2>Data Control & Deletion</h2>
-    <p>You maintain full control of your data at all times. Since data is stored strictly on your device, clearing application storage or uninstalling the app permanently deletes all associated data immediately.</p>
+    <h2>5. Internet Connections the App Makes</h2>
+    <table>
+      <tr><th>Connection</th><th>When</th><th>What is sent</th></tr>
+      <tr><td>Update check: a small version file from our GitHub Pages site (<code>karthic-keyan.github.io/privacy-policy/app-versions.json</code>, with a copy on <code>raw.githubusercontent.com</code>), and sometimes the app&rsquo;s public Google Play page</td><td>When you open or return to the app</td><td>A standard web request. No logs, profiles or identifiers are included.</td></tr>
+      <tr><td>AI model download from GitHub</td><td>Only after you tap download</td><td>A standard download request. No logs, profiles or identifiers are included.</td></tr>
+    </table>
+    <p>The app makes no other network connections.</p>
+
+    <h2>6. Backups, Exports and Device Backup</h2>
+    <ul>
+      <li><strong>Backup files:</strong> &ldquo;Back up data&rdquo; createsldquo;Create Backup&ldquo;Back up data&rdquo; createsrdquo; in Settings creates a file containing all profiles and their data. It is created only when you ask, and saved or shared wherever you choose. The file is not encrypted, so store it somewhere safe. Restoring a backup replaces the data in the app.</li>
+      <li><strong>CSV and PDF exports:</strong> created only when you ask, and shared through the app you pick. Once a file leaves DailyBite, that app or service handles it under its own policy.</li>
+      <li><strong>Android device backup:</strong> if backup is turned on in your phone&rsquo;s settings, Android may include DailyBite&rsquo;s data in your device backup to your Google account. Google manages that backup under your account settings, and we cannot access it.</li>
+    </ul>
+
+    <h2>7. Notifications and Home-Screen Widget</h2>
+    <ul>
+      <li>Meal reminders, goal alerts and fasting alerts are scheduled on your device. No notification service or server is involved.</li>
+      <li>The optional widget shows today&rsquo;s calories, and the profile name when you have more than one, on your home screen, where anyone looking at your phone can see it. Remove the widget to hide it.</li>
+    </ul>
+
+    <h2>8. Permissions Used</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td>POST_NOTIFICATIONS</td><td>Shows the local meal, goal and fasting reminders you turn on.</td></tr>
+      <tr><td>SCHEDULE_EXACT_ALARM</td><td>Delivers reminders and fasting alerts close to the time you set.</td></tr>
+      <tr><td>INTERNET</td><td>Checks for app updates and downloads the optional AI model (section 5).</td></tr>
+    </table>
+
+    <h2>9. Advertising and Tracking</h2>
+    <ul>
+      <li><strong>No advertisements</strong> of any kind.</li>
+      <li><strong>No analytics or tracking SDKs</strong>, and no advertising identifier.</li>
+      <li><strong>No data sales or sharing:</strong> we never collect, aggregate or sell your data.</li>
+    </ul>
+
+    <h2>10. Health Information</h2>
+    <p>DailyBite shows estimates to help you build habits. It is not a medical device and does not give medical advice. Talk to a doctor or dietitian before making major changes to your diet.</p>
+
+    <h2>11. Children&rsquo;s Privacy</h2>
+    <p>DailyBite is not directed at children and does not collect personal information from anyone, including children under 13. A parent or guardian may create a profile for a child; that data stays on the device, as described above.</p>
+
+    <h2>12. Your Control and Deletion</h2>
+    <ul>
+      <li>Delete individual entries at any time.</li>
+      <li>Delete a profile and all of its data in Settings.</li>
+      <li>Delete the AI model in Settings.</li>
+      <li>Clearing the app&rsquo;s storage or uninstalling DailyBite permanently deletes all data in the app. Backup files you saved, and any Android device backup, stay until you delete them.</li>
+    </ul>
+
+    <h2>13. Contacting Us by Email</h2>
+    <p>If you email us, for feedback or to report an AI summary, we receive your email address and whatever you write. We use it only to reply and to improve the app, and we do not share it.</p>
+
+    <h2>14. Changes to This Policy</h2>
+    <p>If this policy changes, we will update this page and the &ldquo;Last updated&rdquo; date above.</p>
 
     <h2>Contact Information</h2>
-    <p>If you have any questions or feedback regarding this Privacy Policy, please contact k-Tech Innovation at <strong>karthik.devacc@gmail.com</strong>.</p>
+    <p>If you have any questions about this Privacy Policy, please contact k-Tech Innovation at <strong>karthik.devacc@gmail.com</strong>.</p>
 
     <footer>
-      &copy; 2026 k-Tech Innovation. All rights reserved. &bull; Fully compliant with Google Play Developer Program Policies.
+      &copy; 2026 k-Tech Innovation. All rights reserved.
     </footer>
   </div>
 </body>
