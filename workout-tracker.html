@@ -135,12 +135,12 @@
     </div>
     <h1>Privacy Policy</h1>
     <div class="date">
-      Last updated: November 28, 2026 &bull; Workout Tracker (<span class="tag">com.ironlogtracker.app</span>) &bull; Published by k-Tech Innovation
+      Last updated: December 5, 2026 &bull; Workout Tracker (<span class="tag">com.ironlogtracker.app</span>) &bull; Published by k-Tech Innovation
     </div>
 
     <div class="highlight-card">
       <h3>Key Commitment to Your Privacy</h3>
-      <p>Workout Tracker is a privacy-first gym app that works offline. We do <strong>NOT</strong> collect, upload, share, or sell your workout logs, personal records, profile, or body weight. They remain exclusively on your device. The app does not currently show ads; it includes Google's AdMob SDK so ads can be added in a future update (see Section 4).</p>
+      <p>Workout Tracker is a privacy-first gym app that works offline. We do <strong>NOT</strong> collect, upload, share, or sell your workout logs, personal records, profile, or body weight. They remain exclusively on your device. The app does not currently show ads; it includes Google's AdMob SDK so ads can be added in a future update (see Section 4). Optional AI summaries are written by a model that runs on your phone (see Section 5).</p>
     </div>
 
     <h2>1. Summary & Core Architecture</h2>
@@ -149,6 +149,7 @@
       <li><strong>Local Storage:</strong> All workout routines, sets, reps, and custom exercises are saved in local sandboxed storage on your device.</li>
       <li><strong>No Account Required:</strong> You never need to create an account, register with an email address, or provide phone numbers or passwords.</li>
       <li><strong>Advertising:</strong> No ads are shown at present. The Google Mobile Ads SDK (AdMob) is included for possible future use.</li>
+      <li><strong>Optional On-Device AI:</strong> AI summaries of your training are written on your phone. The AI model is downloaded only if you choose to (Section 5).</li>
     </ul>
 
     <h2>2. Information Handled Strictly Locally</h2>
@@ -158,6 +159,7 @@
       <li><strong>Set Metrics:</strong> Weights lifted (kg/lbs), target repetitions, completed sets, and volume tonnage calculations.</li>
       <li><strong>Personal Records (PRs):</strong> Historical milestone weights and reps stored locally for progressive overload tracking.</li>
       <li><strong>Templates & Custom Exercises:</strong> User-created split templates and custom movement definitions.</li>
+      <li><strong>AI Summaries:</strong> Summaries you generate with the optional on-device AI (Section 5).</li>
     </ul>
 
     <h2>3. Device Permissions & Usage</h2>
@@ -183,7 +185,7 @@
         <tr>
           <td><span class="tag">INTERNET</span></td>
           <td>Network Access</td>
-          <td>Reserved for the Google Mobile Ads SDK to request ads if ads are added in a future update. Your workout data is never sent over the network.</td>
+          <td>Downloads the optional AI model when you choose to (Section 5), and is reserved for the Google Mobile Ads SDK if ads are added in a future update. Your workout data is never sent over the network.</td>
         </tr>
         <tr>
           <td><span class="tag">AD_ID</span></td>
@@ -207,16 +209,28 @@
       <li><strong>No Data Monetization:</strong> We never sell your data and use no analytics or data-broker services.</li>
     </ul>
 
-    <h2>5. Google Play Data Safety Section Mapping</h2>
+    <h2>5. Optional On-Device AI Summaries</h2>
+    <p>Workout Tracker can write short summaries of your last workout, week and month using an AI model that runs entirely on your phone. This feature is <strong>off until you turn it on</strong> and is only offered on phones that can run it.</p>
+    <ul>
+      <li><strong>Model download:</strong> when you tap download in Settings, the app fetches Google&rsquo;s Gemma 3 1B model (about 557 MB) from our public GitHub repository, <code>github.com/k-Tech-innovation/dailybite-models</code>, using Android&rsquo;s download manager. As with any download, GitHub receives standard connection details such as your IP address and device type, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener" style="color: #FBBF24;">GitHub&rsquo;s Privacy Statement</a>. Nothing about you or your workout log is sent with the request. The file is checked against a fixed checksum before it is used.</li>
+      <li><strong>Summaries stay on your device:</strong> the model runs locally. Your workout log is given to it on your phone only and is never sent to us, to Google or to any other service. Summaries you generate are saved in the app so they can be shown again.</li>
+      <li><strong>Removing it:</strong> you can delete the model in Settings at any time to free the storage. This also deletes saved summaries.</li>
+      <li><strong>Accuracy:</strong> AI summaries can be wrong. They are general observations, not medical or training advice.</li>
+      <li><strong>Reporting a summary:</strong> the report option opens your own email app with the summary text filled in. Nothing is sent unless you choose to send that email.</li>
+      <li>Use of the model is subject to Google&rsquo;s <a href="https://ai.google.dev/gemma/terms" target="_blank" rel="noopener" style="color: #FBBF24;">Gemma Terms of Use</a> and <a href="https://ai.google.dev/gemma/prohibited_use_policy" target="_blank" rel="noopener" style="color: #FBBF24;">Prohibited Use Policy</a>.</li>
+    </ul>
+
+    <h2>6. Google Play Data Safety Section Mapping</h2>
     <p>Workout Tracker declares the following in the Google Play Console Data safety form:</p>
     <ul>
       <li><strong>Data Collected &amp; Shared:</strong> Device or other IDs (advertising ID), declared because the Google Mobile Ads SDK and the advertising ID permission are included in the app. Workout data is never collected.</li>
       <li><strong>Encrypted in Transit:</strong> Yes (the Google Mobile Ads SDK uses HTTPS).</li>
       <li><strong>Account Requirement:</strong> No account creation required.</li>
+      <li><strong>Optional AI model download:</strong> a standard file download from GitHub. No user data is sent, so it is not declared as data collection.</li>
       <li><strong>Contains Ads:</strong> No, not at present. This will be changed to Yes before any ads are shown.</li>
     </ul>
 
-    <h2>6. Data Control & Permanent Deletion</h2>
+    <h2>7. Data Control & Permanent Deletion</h2>
     <p>You have full autonomy over your data at all times:</p>
     <ul>
       <li><strong>In-App Deletion:</strong> Delete individual workouts, sets, or templates directly inside the app.</li>
@@ -224,13 +238,13 @@
       <li><strong>App Uninstall:</strong> Completely uninstalling Workout Tracker removes all locally stored files immediately and irreversibly.</li>
     </ul>
 
-    <h2>7. Children's Privacy (COPPA & GDPR-K Compliance)</h2>
+    <h2>8. Children's Privacy (COPPA & GDPR-K Compliance)</h2>
     <p>Workout Tracker is not directed at children under 13 (or under 16 in the European Union), and we do not knowingly collect personal information from them. Workout data entered in the app never leaves the device, whatever the user's age.</p>
 
-    <h2>8. Security</h2>
+    <h2>9. Security</h2>
     <p>Your workout records are never sent to any server. All files reside inside Android's sandboxed storage environment protected by OS-level file encryption.</p>
 
-    <h2>9. Contact Information</h2>
+    <h2>10. Contact Information</h2>
     <p>If you have any questions or feedback regarding this Privacy Policy, please contact k-Tech Innovation at:</p>
     <ul>
       <li><strong>Support Email:</strong> <a href="mailto:ktechinnovationltd@gmail.com" style="color: #FBBF24;">ktechinnovationltd@gmail.com</a></li>

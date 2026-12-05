@@ -165,9 +165,9 @@
 <body>
   <div class="container">
     <a href="/" class="back-nav">&larr; Back to all policies</a>
-    <span class="badge">100% Offline & Ad-Free</span>
+    <span class="badge">Works Offline &bull; Ad-Free</span>
     <h1>Privacy Policy</h1>
-    <div class="date">Effective Date: September 27, 2026 &bull; <strong>Expense Tracker</strong> (<code>com.Ledgely.app</code>) &bull; Published by <strong>k-Tech Innovation</strong></div>
+    <div class="date">Last updated: December 5, 2026 &bull; <strong>Expense Tracker</strong> (<code>com.Ledgely.app</code>) &bull; Published by <strong>k-Tech Innovation</strong></div>
 
     <!-- Google Play Store Listing & Entity Identifiers Table -->
     <table class="identity-table">
@@ -203,7 +203,7 @@
 
     <div class="highlight-card">
       <h3>Key Commitment to Your Privacy</h3>
-      <p><strong>Expense Tracker</strong> does <strong>NOT</strong> collect, upload, transmit, share, or sell any of your financial or personal information. The app is completely <strong>Ad-Free</strong>, operates <strong>100% Offline</strong>, and stores all records exclusively on your device in an isolated, private SQLite database.</p>
+      <p><strong>Expense Tracker</strong> does <strong>NOT</strong> collect, upload, transmit, share, or sell any of your financial or personal information. The app is completely <strong>Ad-Free</strong>, works <strong>offline</strong>, and stores all records exclusively on your device in an isolated, private SQLite database. The internet is used only for an app update check and, if you choose, to download an optional on-device AI model (see Sections 5 and 6). Neither sends your records.</p>
     </div>
 
     <h2>1. Scope & Application Details</h2>
@@ -225,6 +225,7 @@
       <li><strong>Subscriptions & Bills:</strong> Service names, recurring frequencies, due dates, and billing amounts.</li>
       <li><strong>Investment Portfolio:</strong> Asset names (stocks, mutual funds, gold, crypto, real estate), invested values, and current manual valuations.</li>
       <li><strong>App Preferences:</strong> Selected currency symbol/code (USD, EUR, GBP, INR, JPY, etc.) and visual theme mode (System Default, Light, Dark).</li>
+      <li><strong>AI Summaries:</strong> Spending summaries you generate with the optional on-device AI (Section 5).</li>
     </ul>
 
     <h2>4. Device Permissions & Purpose</h2>
@@ -248,10 +249,37 @@
           <td><strong>STORAGE ACCESS</strong></td>
           <td>Used exclusively when you explicitly export transactions to CSV/JSON files or import a local backup file that you manually select.</td>
         </tr>
+        <tr>
+          <td><strong>INTERNET</strong></td>
+          <td>Used only for the app update check and the optional AI model download listed in Section 6. Your financial records are never sent over the network.</td>
+        </tr>
       </tbody>
     </table>
 
-    <h2>5. Advertising, Analytics & Tracking Declarations</h2>
+    <h2>5. Optional On-Device AI Summaries</h2>
+    <p>Expense Tracker can write short summaries of your spending for the week and month using an AI model that runs entirely on your phone. This feature is <strong>off until you turn it on</strong> and is only offered on phones that can run it.</p>
+    <ul>
+      <li><strong>Model download:</strong> when you tap download in Settings, the app fetches Google&rsquo;s Gemma 3 1B model (about 557 MB) from our public GitHub repository, <code>github.com/k-Tech-innovation/dailybite-models</code>, using Android&rsquo;s download manager. As with any download, GitHub receives standard connection details such as your IP address and device type, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub&rsquo;s Privacy Statement</a>. Nothing about you or your transactions is sent with the request. The file is checked against a fixed checksum before it is used.</li>
+      <li><strong>Summaries stay on your device:</strong> the model runs locally. Your transactions is given to it on your phone only and is never sent to us, to Google or to any other service. Summaries you generate are saved in the app so they can be shown again.</li>
+      <li><strong>Removing it:</strong> you can delete the model in Settings at any time to free the storage. This also deletes saved summaries.</li>
+      <li><strong>Accuracy:</strong> AI summaries can be wrong. They are general observations, not financial advice.</li>
+      <li><strong>Reporting a summary:</strong> the report option opens your own email app with the summary text filled in. Nothing is sent unless you choose to send that email.</li>
+      <li>Use of the model is subject to Google&rsquo;s <a href="https://ai.google.dev/gemma/terms" target="_blank" rel="noopener">Gemma Terms of Use</a> and <a href="https://ai.google.dev/gemma/prohibited_use_policy" target="_blank" rel="noopener">Prohibited Use Policy</a>.</li>
+    </ul>
+
+    <h2>6. Internet Connections the App Makes</h2>
+    <table class="data-table">
+      <thead>
+        <tr><th>Connection</th><th>When</th><th>What is sent</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Update check: a small version file from our GitHub Pages site (<code>karthic-keyan.github.io/privacy-policy/app-versions.json</code>, with a copy on <code>raw.githubusercontent.com</code>), and sometimes the app&rsquo;s public Google Play page</td><td>When you open the app</td><td>A standard web request. No personal or app data is included.</td></tr>
+        <tr><td>AI model download from GitHub (optional)</td><td>Only after you tap download</td><td>A standard download request. No personal or app data is included.</td></tr>
+      </tbody>
+    </table>
+    <p>The app makes no other network connections. All features work without internet.</p>
+
+    <h2>7. Advertising, Analytics & Tracking Declarations</h2>
     <p>We declare that Expense Tracker contains:</p>
     <ul>
       <li><strong>NO Advertisements:</strong> Zero banner ads, zero interstitial ads, zero video rewards, and no ad network SDKs.</li>
@@ -259,7 +287,7 @@
       <li><strong>NO Data Monetization:</strong> We never harvest, aggregate, sell, or license your financial records or usage habits to data brokers.</li>
     </ul>
 
-    <h2>6. Data Control, Retention & Deletion Rights</h2>
+    <h2>8. Data Control, Retention & Deletion Rights</h2>
     <p>You maintain full ownership and control of your data at all times:</p>
     <ul>
       <li><strong>In-App Deletion:</strong> You can edit or permanently delete individual transactions, categories, budgets, and subscriptions directly within the app.</li>
@@ -267,13 +295,13 @@
       <li><strong>Complete Erasure:</strong> Clearing the application's storage in your device settings (<strong>Settings &gt; Apps &gt; Expense Tracker &gt; Storage &gt; Clear Storage/Data</strong>) or uninstalling the app permanently erases all local database records from your device immediately.</li>
     </ul>
 
-    <h2>7. Children's Privacy</h2>
+    <h2>9. Children's Privacy</h2>
     <p>Expense Tracker does not collect personal information from any user, including children under the age of 13 (or under 16 in the EEA). The application complies fully with COPPA, GDPR, and Google Play Families Policy guidelines.</p>
 
-    <h2>8. Google Play Policy Compliance</h2>
+    <h2>10. Google Play Policy Compliance</h2>
     <p>Expense Tracker complies fully with Google Play Developer Program Policies, specifically the User Data Policy and Financial Services policy. We declare that Expense Tracker does not collect, handle, or transmit Personal and Sensitive User Data to external endpoints.</p>
 
-    <h2>9. Contact Information</h2>
+    <h2>11. Contact Information</h2>
     <p>If you have any questions, feedback, or require clarification regarding this Privacy Policy or your data privacy while using Expense Tracker, please contact the developer and publishing entity:</p>
     <ul>
       <li><strong>Developer / Entity:</strong> k-Tech Innovation (KTech Innovation)</li>

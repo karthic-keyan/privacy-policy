@@ -120,17 +120,17 @@
 <body>
   <div class="container">
     <a href="/" class="back-nav">&larr; Back to all policies</a>
-    <span class="badge">100% Offline & Ad-Free</span>
+    <span class="badge">Local-First &bull; Ad-Free</span>
     <h1>Privacy Policy</h1>
-    <div class="date">Effective Date: October 2026 &bull; Apex Folio (com.apexfolio.app) &bull; Published by k-Tech Innovation</div>
+    <div class="date">Last updated: December 5, 2026 &bull; Apex Folio (com.apexfolio.app) &bull; Published by k-Tech Innovation</div>
 
     <div class="highlight-card">
       <h3>Key Commitment to Your Privacy</h3>
-      <p>Apex Folio does <strong>NOT</strong> collect, upload, share, or sell any of your personal or financial information. The app is completely <strong>Ad-Free</strong>, runs <strong>100% Offline</strong>, and stores all user data exclusively on your device.</p>
+      <p>Apex Folio does <strong>NOT</strong> collect, upload, share, or sell any of your personal or financial information. The app is completely <strong>Ad-Free</strong> and stores all user data exclusively on your device. It works offline; the internet is used only for the optional features listed in Section 4, and none of them send your quantities, values or personal details.</p>
     </div>
 
     <h2>1. Summary & Core Principles</h2>
-    <p>Apex Folio provides private wealth, investment, and portfolio tracking with 100% offline security.</p>
+    <p>Apex Folio provides private wealth, investment, and portfolio tracking, with your data kept on your device.</p>
     <ul>
       <li><strong>Zero Remote Data Collection:</strong> We do not operate user analytics, telemetry, or external logging servers.</li>
       <li><strong>Local Processing:</strong> All application calculations, XIRR returns, and tax projections happen entirely on your local device.</li>
@@ -145,9 +145,33 @@
     <table>
       <tr><th>Permission</th><th>Purpose</th></tr>
       <tr><td>USE_BIOMETRIC / USE_FINGERPRINT</td><td>Secures your portfolio view behind biometric device authentication (Fingerprint / Face Unlock). Handled by Android BiometricPrompt; biometric data never leaves your device's hardware enclave.</td></tr>
+      <tr><td>INTERNET</td><td>Only for the optional connections listed in Section 4.</td></tr>
     </table>
 
-    <h2>4. Advertising & Tracking Declarations</h2>
+    <h2>4. Internet Connections the App Makes</h2>
+    <table>
+      <tr><th>Connection</th><th>When</th><th>What is sent</th></tr>
+      <tr><td>Live market prices from Yahoo Finance (<code>query1.finance.yahoo.com</code>) and mutual fund NAVs from <code>api.mfapi.in</code></td><td>Only when you tap &ldquo;Sync Live Market Prices&rdquo; in Tools</td><td>The stock symbols and fund scheme codes of your holdings, one request each. No quantities, values or personal details. These services handle requests under their own privacy policies.</td></tr>
+      <tr><td>Currency exchange rates from <code>open.er-api.com</code> (backup: <code>api.exchangerate-api.com</code>)</td><td>When your default currency is not INR</td><td>A standard request for INR exchange rates. Nothing about your portfolio.</td></tr>
+      <tr><td>Update check: a small version file from our GitHub Pages site (<code>karthic-keyan.github.io/privacy-policy/app-versions.json</code>, with a copy on <code>raw.githubusercontent.com</code>), and sometimes the app&rsquo;s public Google Play page</td><td>When you open the app</td><td>A standard web request. No personal or app data is included.</td></tr>
+      <tr><td>AI model download from GitHub (optional)</td><td>Only after you tap download</td><td>A standard download request. No personal or app data is included.</td></tr>
+    </table>
+    <p>The app makes no other network connections.</p>
+
+    <h2>5. On-Device AI Summaries</h2>
+    <p>Apex Folio can write a short summary of your portfolio on the Analytics tab. It is written <strong>on your phone</strong>; your holdings are never sent to us, to Google or to any other service.</p>
+    <ul>
+      <li><strong>Phones with Gemini Nano:</strong> the summary uses Gemini Nano, the AI model built into some Android phones, through Android&rsquo;s AICore system service. Android downloads and manages that model.</li>
+      <li><strong>Other phones (optional):</strong> you can download Google&rsquo;s Gemma 3 1B model in Tools &amp; Settings. This feature is off until you turn it on and is only offered on phones that can run it.</li>
+      <li><strong>Model download:</strong> when you tap download in Tools &amp; Settings, the app fetches Google&rsquo;s Gemma 3 1B model (about 557 MB) from our public GitHub repository, <code>github.com/k-Tech-innovation/dailybite-models</code>, using Android&rsquo;s download manager. As with any download, GitHub receives standard connection details such as your IP address and device type, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub&rsquo;s Privacy Statement</a>. Nothing about you or your portfolio is sent with the request. The file is checked against a fixed checksum before it is used.</li>
+      <li><strong>Summaries stay on your device:</strong> the model runs locally. Your portfolio is given to it on your phone only and is never sent to us, to Google or to any other service. Summaries you generate are saved in the app so they can be shown again.</li>
+      <li><strong>Removing it:</strong> you can delete the model in Tools &amp; Settings at any time to free the storage. This also deletes saved summaries.</li>
+      <li><strong>Accuracy:</strong> AI summaries can be wrong. They are general observations, not financial advice, and never tell you to buy or sell.</li>
+      <li><strong>Reporting a summary:</strong> the report option opens your own email app with the summary text filled in. Nothing is sent unless you choose to send that email.</li>
+      <li>Use of the model is subject to Google&rsquo;s <a href="https://ai.google.dev/gemma/terms" target="_blank" rel="noopener">Gemma Terms of Use</a> and <a href="https://ai.google.dev/gemma/prohibited_use_policy" target="_blank" rel="noopener">Prohibited Use Policy</a>.</li>
+    </ul>
+
+    <h2>6. Advertising & Tracking Declarations</h2>
     <p>We strictly declare that Apex Folio contains:</p>
     <ul>
       <li><strong>NO Advertisements:</strong> Zero banner ads, video ads, or interstitial advertisements.</li>
@@ -155,13 +179,13 @@
       <li><strong>NO Data Monetization:</strong> We never harvest, aggregate, or sell your data.</li>
     </ul>
 
-    <h2>5. Children's Privacy</h2>
+    <h2>7. Children's Privacy</h2>
     <p>Apex Folio does not collect any personal information from any user, including children under the age of 13. The application is completely safe for audiences of all ages.</p>
 
-    <h2>6. Data Control & Deletion</h2>
+    <h2>8. Data Control & Deletion</h2>
     <p>You maintain full control of your data at all times. Since data is stored strictly on your device, you can export your data anytime via JSON/CSV, and clearing application storage or uninstalling the app permanently deletes all associated data immediately.</p>
 
-    <h2>7. Contact Information</h2>
+    <h2>9. Contact Information</h2>
     <p>If you have any questions or feedback regarding this Privacy Policy, please contact k-Tech Innovation at <strong>ktechinnovationltd@gmail.com</strong> or <strong>karthik.devacc@gmail.com</strong>.</p>
 
     <footer>

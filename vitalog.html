@@ -100,11 +100,11 @@
     <a href="./" class="back-nav">&larr; Back to all policies</a>
     <span class="badge">Offline &bull; Ad-Free &bull; No Account</span>
     <h1>Privacy Policy</h1>
-    <div class="date">Last updated: November 24, 2026 &bull; Vitalog (<code>com.ktechinnovation.vitalog</code>) &bull; Published by ktechinnovation</div>
+    <div class="date">Last updated: December 5, 2026 &bull; Vitalog (<code>com.ktechinnovation.vitalog</code>) &bull; Published by ktechinnovation</div>
 
     <div class="highlight-card">
       <h3>Everything stays on your phone</h3>
-      <p>Vitalog does <strong>not</strong> collect, upload, share or sell any of your information. The app is <strong>ad-free</strong>, works <strong>fully offline</strong>, needs <strong>no account</strong>, and stores your health data only on your device.</p>
+      <p>Vitalog does <strong>not</strong> collect, upload, share or sell any of your information. The app is <strong>ad-free</strong>, works <strong>fully offline</strong>, needs <strong>no account</strong>, and stores your health data only on your device. Optional AI summaries are written by a model that runs on your phone.</p>
     </div>
 
     <h2>1. Information the app stores (on your device only)</h2>
@@ -113,6 +113,7 @@
       <li><strong>Health records:</strong> the weigh-ins, notes and body measurements (waist, chest, hips, body-fat percentage) you log.</li>
       <li><strong>Blood test reports:</strong> photos or PDF files of lab reports you add, the text read from them, and the test results you confirm or enter (for example hemoglobin, HbA1c or cholesterol values, reference ranges, report date and lab name).</li>
       <li><strong>Settings:</strong> theme, reminder times and profile lock settings. A PIN is stored only as a salted one-way hash, never in readable form.</li>
+    <li><strong>AI summaries:</strong> summaries you generate with the optional on-device AI (section 6).</li>
     </ul>
     <p>This data is stored <strong>only on your device</strong>, in the app's private storage. It is never sent to us or to anyone else. Android's automatic cloud backup is turned off for Vitalog, so your health data is not copied to a cloud account either.</p>
 
@@ -135,22 +136,38 @@
     <h2>5. Notifications</h2>
     <p>Daily weigh-in reminders are scheduled locally on your device. No server is involved. After your phone restarts, the app re-schedules them on the device.</p>
 
-    <h2>6. Internet use</h2>
-    <p>All features work fully offline. The app makes one optional network request: an <strong>update check</strong> that downloads a small public version file from GitHub Pages to tell you when a newer version is on Google Play. No personal data is sent. If your device is offline, the check is simply skipped.</p>
+    <h2>6. Optional on-device AI summaries</h2>
+    <p>Vitalog can write short summaries of your weight trend for the last week, month or 3 months using an AI model that runs entirely on your phone. This feature is <strong>off until you turn it on</strong> and is only offered on phones that can run it.</p>
+    <ul>
+      <li><strong>Model download:</strong> when you tap download in Settings, the app fetches Google&rsquo;s Gemma 3 1B model (about 557 MB) from our public GitHub repository, <code>github.com/k-Tech-innovation/dailybite-models</code>, using Android&rsquo;s download manager. As with any download, GitHub receives standard connection details such as your IP address and device type, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub&rsquo;s Privacy Statement</a>. Nothing about you or your health data is sent with the request. The file is checked against a fixed checksum before it is used.</li>
+      <li><strong>Summaries stay on your device:</strong> the model runs locally. Your health data is given to it on your phone only and is never sent to us, to Google or to any other service. Summaries you generate are saved in the app so they can be shown again.</li>
+      <li><strong>Removing it:</strong> you can delete the model in Settings at any time to free the storage. This also deletes saved summaries.</li>
+      <li><strong>Accuracy:</strong> AI summaries can be wrong. They are general observations, not medical advice.</li>
+      <li><strong>Reporting a summary:</strong> the report option opens your own email app with the summary text filled in. Nothing is sent unless you choose to send that email.</li>
+      <li>Use of the model is subject to Google&rsquo;s <a href="https://ai.google.dev/gemma/terms" target="_blank" rel="noopener">Gemma Terms of Use</a> and <a href="https://ai.google.dev/gemma/prohibited_use_policy" target="_blank" rel="noopener">Prohibited Use Policy</a>.</li>
+    </ul>
+    <p>Summaries describe your logged numbers only. They never interpret lab results; when a report has results outside the lab&rsquo;s reference range, the summary only suggests going over them with your doctor.</p>
 
-    <h2>7. Backups and exports</h2>
+    <h2>7. Internet use</h2>
+    <p>All features work fully offline. The app makes only these network requests:</p>
+    <ul>
+      <li><strong>Update check:</strong> downloads a small public version file from GitHub Pages to tell you when a newer version is on Google Play. No personal data is sent. If your device is offline, the check is simply skipped.</li>
+      <li><strong>AI model download (optional):</strong> only after you tap download in Settings (section 6). No personal or health data is sent.</li>
+    </ul>
+
+    <h2>8. Backups and exports</h2>
     <p>When you choose <strong>Export backup</strong> or <strong>Export CSV</strong>, the app creates a file and opens the Android share sheet; you decide where it goes. A backup contains all profiles, including lab report photos and PDFs. Backup files are not encrypted, so store them somewhere private. <strong>Restore a backup</strong> (from Settings, or from the welcome screen on a new phone) reads a file you pick and replaces the app's data with it. We never receive these files.</p>
 
-    <h2>8. Data deletion</h2>
+    <h2>9. Data deletion</h2>
     <p>You can delete individual entries, measurements, lab reports (including their photos and PDFs) or whole profiles within the app. Clearing the app's storage in Android settings, or uninstalling the app, permanently removes all of its data from your device. Because we hold no copy, there is nothing for us to delete on our side.</p>
 
-    <h2>9. Medical disclaimer</h2>
+    <h2>10. Medical disclaimer</h2>
     <p>Vitalog is for personal tracking only and does not provide medical advice. Always consult a qualified health professional about your results.</p>
 
-    <h2>10. Children's privacy</h2>
+    <h2>11. Children's privacy</h2>
     <p>Vitalog does not collect personal information from anyone, including children under 13.</p>
 
-    <h2>11. Permissions</h2>
+    <h2>12. Permissions</h2>
     <div class="table-wrap">
       <table>
         <tr><th>Permission</th><th>Why</th></tr>
@@ -159,14 +176,14 @@
         <tr><td>Run at startup (RECEIVE_BOOT_COMPLETED)</td><td>Re-schedules your reminders after the phone restarts.</td></tr>
         <tr><td>Biometrics (USE_BIOMETRIC)</td><td>Optional fingerprint unlock for a profile.</td></tr>
         <tr><td>Vibrate</td><td>Haptic feedback when you save.</td></tr>
-        <tr><td>Internet</td><td>Only for the optional update check.</td></tr>
+        <tr><td>Internet</td><td>Only for the optional update check and, if you choose, the AI model download.</td></tr>
       </table>
     </div>
 
-    <h2>12. Changes to this policy</h2>
+    <h2>13. Changes to this policy</h2>
     <p>If we update this policy, the new version will be published at this same address with a new "Last updated" date.</p>
 
-    <h2>13. Contact</h2>
+    <h2>14. Contact</h2>
     <p>Questions or feedback: <strong>ktechinnovationltd@gmail.com</strong></p>
 
     <footer>
