@@ -61,6 +61,18 @@
       "message": "A new version of Quick Dice is available on Google Play. Update now for the latest features and improvements!",
       "releaseNotes": "• Bottom bar no longer sits under the phone's navigation buttons\n• Tabs stay readable with large font sizes\n• More reliable roll history",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.karthikeyanr.quickdice"
+    },
+    "com.ktechinnovation.weighttracker": {
+      "minVersion": "1.0.0",
+      "minVersionCode": 1,
+      "forceUpdate": false,
+      "appName": "Weight Tracker",
+      "latestVersion": "1.0.0",
+      "latestVersionCode": 1,
+      "title": "Weight Tracker Update Available",
+      "message": "A new version of Weight Tracker is available on Google Play. Update now for the latest features and improvements!",
+      "releaseNotes": "First release: a private, offline weight tracker for the whole family\n• Profiles with goals, BMI, charts with a 7-day average, streaks and badges\n• Body measurements: waist, chest, hips and body fat\n• Optional AI weight summaries, written privately on your phone\n• Daily reminders, PIN/fingerprint lock, and backup to a file",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.ktechinnovation.weighttracker"
     }
   }
 }
