@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-25",
   "apps": {
     "com.dailybite.app": {
       "minVersion": "1.0.0",
@@ -43,11 +43,11 @@
       "minVersionCode": 1,
       "forceUpdate": false,
       "appName": "Apex Folio",
-      "latestVersion": "1.0.3",
-      "latestVersionCode": 4,
+      "latestVersion": "1.0.10",
+      "latestVersionCode": 11,
       "title": "Apex Folio Update Available",
       "message": "A new version of Apex Folio is available on Google Play. Update now for the latest features and improvements!",
-      "releaseNotes": "• New app icon and splash screen\n• Start with an empty portfolio and add your own holdings\n• Navigation bar no longer hides buttons",
+      "releaseNotes": "• Pick the on-device AI model that suits your phone (phones without Gemini Nano)\n• Five models, from a fast 328 MB one to Google's Gemma 4\n• Summaries are written privately on your phone",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.apexfolio.app"
     },
     "com.karthikeyanr.quickdice": {
