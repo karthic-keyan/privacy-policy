@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - WeatherApp</title>
+  <title>Privacy Policy - Weather App</title>
   <style>
     :root {
       --primary: #4F46E5;
@@ -120,50 +120,62 @@
 <body>
   <div class="container">
     <a href="/" class="back-nav">&larr; Back to all policies</a>
-    <span class="badge">100% Offline & Ad-Free</span>
+    <span class="badge">Ad-Free &amp; No Account</span>
     <h1>Privacy Policy</h1>
-    <div class="date">Effective Date: September 2026 &bull; WeatherApp (com.yourname.weatherapp) &bull; Published by k-Tech Innovation</div>
+    <div class="date">Last updated: 27 December 2026 &bull; Weather App (com.yourname.weatherapp) &bull; Published by k-Tech Innovation</div>
 
     <div class="highlight-card">
-      <h3>Key Commitment to Your Privacy</h3>
-      <p>WeatherApp does <strong>NOT</strong> collect, upload, share, or sell any of your personal information. The app is completely <strong>Ad-Free</strong>, runs <strong>100% Offline</strong>, and stores all user data exclusively on your device.</p>
+      <h3>In short</h3>
+      <p>Weather App has no ads, no account and no tracking, and we do not run a server that receives your data. To show a forecast, the app <strong>sends the coordinates of the place you are viewing to Open-Meteo</strong>, the weather data provider. If you allow location access, that includes your current location. You can deny location access and search for a city instead.</p>
     </div>
 
-    <h2>1. Summary & Core Principles</h2>
-    <p>WeatherApp delivers atmospheric forecasts without tracking your travel history.</p>
+    <h2>1. Location</h2>
     <ul>
-      <li><strong>Zero Remote Data Collection:</strong> We do not operate user analytics or external logging servers.</li>
-      <li><strong>Local Processing:</strong> All application calculations and operations happen entirely within your local device CPU.</li>
-      <li><strong>No Account Required:</strong> You never need to submit an email address, password, or profile information to use WeatherApp.</li>
+      <li><strong>Optional:</strong> the app asks for your permission first. If you say no, you can still search for any city.</li>
+      <li><strong>When it is used:</strong> only while the app is open, when it starts or when you choose &ldquo;Use my current location&rdquo;. There is no background tracking.</li>
+      <li><strong>What it is used for:</strong> getting the weather and air quality where you are, and showing the name of the place.</li>
+      <li><strong>Where it goes:</strong> your coordinates are sent to Open-Meteo to get the forecast. To find the place name, the app uses your phone&rsquo;s built-in address lookup, which on most Android phones is provided by Google and may send the coordinates to Google.</li>
     </ul>
 
-    <h2>2. Information Handled Locally</h2>
-<p>WeatherApp requests current weather conditions for selected cities. WeatherApp does NOT store location history, track continuous background GPS, or profile user travel.</p>
-<h2>3. Permissions Used</h2>
-<table>
-  <tr><th>Permission</th><th>Purpose</th></tr>
-  <tr><td>ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION</td><td>Used strictly to determine your current city when you tap refresh, without background tracking.</td></tr>
-</table>
+    <h2>2. Information Stored on Your Phone</h2>
+    <p>Your favorite places (name and coordinates), recent city searches, and settings such as units and theme are stored on your phone. We do not receive them. If Android backup is turned on, your phone may include them in the backup in your own Google account.</p>
+
+    <h2>3. Internet Connections the App Makes</h2>
+    <table>
+      <tr><th>Connection</th><th>When</th><th>What is sent</th></tr>
+      <tr><td>Forecast, air quality and past weather from Open-Meteo (<code>open-meteo.com</code>)</td><td>When you view, refresh or look back at the weather for a place</td><td>The coordinates of that place. For past weather, also the dates.</td></tr>
+      <tr><td>City search from Open-Meteo (<code>geocoding-api.open-meteo.com</code>)</td><td>While you type in the search box and when you search</td><td>The text you type.</td></tr>
+      <tr><td>Your phone&rsquo;s address lookup service (usually Google)</td><td>When the app uses your current location</td><td>Your coordinates, to get the name of the place.</td></tr>
+      <tr><td>Update check: a small version file from our GitHub Pages site (<code>karthic-keyan.github.io</code>, with a copy on <code>raw.githubusercontent.com</code>), and sometimes the app&rsquo;s public Google Play page</td><td>When you open the app</td><td>A standard web request. Your location, favorites and searches are not included.</td></tr>
+    </table>
+    <p>As with any internet request, these services can see your IP address. They handle requests under their own policies: <a href="https://open-meteo.com/en/terms" style="color:#818CF8">Open-Meteo terms and privacy</a>, <a href="https://policies.google.com/privacy" style="color:#818CF8">Google Privacy Policy</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" style="color:#818CF8">GitHub Privacy Statement</a>.</p>
+
+    <h2>4. Permissions Used</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td>Approximate and precise location (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION)</td><td>To show the weather where you are. Optional, and used only while the app is open.</td></tr>
+      <tr><td>Internet access</td><td>To load weather data and check for updates.</td></tr>
+    </table>
 
     <h2>Advertising & Tracking Declarations</h2>
-    <p>We strictly declare that WeatherApp contains:</p>
+    <p>Weather App contains:</p>
     <ul>
       <li><strong>NO Advertisements:</strong> Zero banner ads, video ads, or interstitial advertisements.</li>
       <li><strong>NO Analytics SDKs:</strong> Zero tracking frameworks, third-party analytics libraries, or advertising identifiers.</li>
-      <li><strong>NO Data Monetization:</strong> We never harvest, aggregate, or sell your data.</li>
+      <li><strong>NO Data Monetization:</strong> We never sell your data.</li>
     </ul>
 
     <h2>Children's Privacy</h2>
-    <p>WeatherApp does not collect any personal information from any user, including children under the age of 13. The application is completely safe for audiences of all ages.</p>
+    <p>Weather App has no accounts, does not ask for names or contact details, and does not knowingly collect personal information from children. The connections listed above work the same way for all users.</p>
 
     <h2>Data Control & Deletion</h2>
-    <p>You maintain full control of your data at all times. Since data is stored strictly on your device, clearing application storage or uninstalling the app permanently deletes all associated data immediately.</p>
+    <p>You can remove favorites and clear your search history in the app. Clearing the app&rsquo;s storage or uninstalling it removes its data from your phone. You can turn off location access at any time in your phone&rsquo;s settings. We hold no data about you on a server, so there is nothing for us to delete.</p>
 
     <h2>Contact Information</h2>
     <p>If you have any questions or feedback regarding this Privacy Policy, please contact k-Tech Innovation at <strong>karthik.devacc@gmail.com</strong>.</p>
 
     <footer>
-      &copy; 2026 k-Tech Innovation. All rights reserved. &bull; Fully compliant with Google Play Developer Program Policies.
+      &copy; 2026 k-Tech Innovation. All rights reserved.
     </footer>
   </div>
 </body>
