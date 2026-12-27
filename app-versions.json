@@ -31,11 +31,11 @@
       "minVersionCode": 1,
       "forceUpdate": false,
       "appName": "Weather App",
-      "latestVersion": "1.4.4",
-      "latestVersionCode": 19,
+      "latestVersion": "1.4.5",
+      "latestVersionCode": 20,
       "title": "Weather App Update Available",
       "message": "A new version of Weather App is available on Google Play. Update now for the latest features and improvements!",
-      "releaseNotes": "• Navigation bar labels stay readable with large font sizes\n• Stability improvements",
+      "releaseNotes": "• Clearer privacy policy about how your location is used\n• Location is still optional",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.yourname.weatherapp"
     },
     "com.apexfolio.app": {
@@ -43,11 +43,11 @@
       "minVersionCode": 1,
       "forceUpdate": false,
       "appName": "Apex Folio",
-      "latestVersion": "1.0.10",
-      "latestVersionCode": 11,
+      "latestVersion": "1.0.11",
+      "latestVersionCode": 12,
       "title": "Apex Folio Update Available",
       "message": "A new version of Apex Folio is available on Google Play. Update now for the latest features and improvements!",
-      "releaseNotes": "• Pick the on-device AI model that suits your phone (phones without Gemini Nano)\n• Five models, from a fast 328 MB one to Google's Gemma 4\n• Summaries are written privately on your phone",
+      "releaseNotes": "• The backup button now says \"Export JSON Backup\"\n• The backup file is not encrypted, so keep it somewhere safe",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.apexfolio.app"
     },
     "com.karthikeyanr.quickdice": {
