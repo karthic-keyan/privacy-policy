@@ -11,7 +11,7 @@
       "latestVersionCode": 19,
       "title": "DailyBite Update Available",
       "message": "A new version of DailyBite is available on Google Play. Update now for the latest features and improvements!",
-      "releaseNotes": "• Fresh new app icon\n• AI summaries: pick the AI model that suits your phone, from a fast 328 MB one to Google's Gemma 4\n• Your food log still never leaves your phone",
+      "releaseNotes": "• Fixed the widget's \"+\" button when the app is closed\n• Correct weight changes when you switch between kg and lbs\n• Food you add to a past day now stays on that day\n• The keyboard no longer covers what you're typing",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.dailybite.app"
     },
     "com.Ledgely.app": {
