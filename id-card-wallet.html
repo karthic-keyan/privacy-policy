@@ -126,19 +126,20 @@
     <a href="/" class="back-nav">&larr; Back to all policies</a>
     <span class="badge">Offline &amp; Ad-Free</span>
     <h1>Privacy Policy</h1>
-    <div class="date">Last updated: November 28, 2026 &bull; ID Card Wallet (com.id_vault.app) &bull; Published by k-Tech Innovation</div>
+    <div class="date">Last updated: January 1, 2027 &bull; ID Card Wallet (com.id_vault.app) &bull; Published by k-Tech Innovation</div>
 
 <p>Welcome to <strong>ID Card Wallet ("we", "our", or "us")</strong>, published by <strong>k-Tech Innovation</strong>. We respect your privacy and are deeply committed to protecting your sensitive identity, document, and credential data. This Privacy Policy governs the practices regarding data handling, permissions, and security for the <strong>ID Card Wallet</strong> mobile application for Android (<code>com.id_vault.app</code>).</p>
 <hr />
 <h2>1. Summary: Offline, Encrypted &amp; Zero Data Collection</h2>
 <ul>
 <li><strong>Zero Data Collection:</strong> We do not collect, transmit, store, sell, or share any personal, identity, document, or biometric information.</li>
-<li><strong>Offline Storage:</strong> All stored identities, credentials, scanned documents, and notes reside strictly on your local device in an encrypted SQLite database and secure hardware keychain.</li>
-<li><strong>Client-Side Hardware Encryption:</strong> Sensitive keys and credentials are encrypted using AES-256 and Android Secure KeyStore (<code>expo-secure-store</code>). Decryption keys never leave your device.</li>
+<li><strong>Offline Storage:</strong> Everything you enter, including scanned documents and notes, is stored only on your device, in the app's private storage. Android's cloud backup is turned off for the app's data.</li>
+<li><strong>On-Device Encryption:</strong> Scans, document numbers, notes, extra fields, phone numbers, and medical notes are encrypted with AES-256-GCM. The encryption key is itself encrypted with a key made from your PIN and kept with the help of the Android Keystore (<code>expo-secure-store</code>). It never leaves your device, except inside a backup file that you export yourself, where your backup password protects it.</li>
+<li><strong>What Is Not Encrypted Separately:</strong> Document titles, types, dates, issuing authority, tags, profile names, dates of birth, blood group, the emergency contact's name, the last 4 digits of a document number, and the security log (which mentions document titles) are kept in the app's private storage without this extra encryption. Other apps cannot read that storage, and the app shows none of it until you unlock the vault.</li>
 <li><strong>No Third-Party Advertising:</strong> ID Card Wallet is 100% ad-free. We do not integrate advertising SDKs, tracking pixels, or data brokers.</li>
 <li><strong>No Third-Party Analytics:</strong> We do not run third-party telemetry, behavior tracking, or user surveillance frameworks (no Google Analytics, Firebase, or Facebook SDK).</li>
 <li><strong>No Cloud Account Required:</strong> You can use all features of ID Card Wallet without registering an account, providing an email, or connecting to any cloud server.</li>
-<li><strong>Update Check Only:</strong> The only network request the app makes is a check for a newer app version. It downloads a small public version file from GitHub (and, as a fallback, the public Google Play listing page). No vault data, identifiers, or analytics are sent with this request.</li>
+<li><strong>Update Check Only:</strong> The only network request the app makes by itself is a check for a newer app version, at most about once a day. It downloads a small public version file from GitHub (and, as a fallback, the public Google Play listing page). No vault data, identifiers, or analytics are sent with this request; as with any web request, GitHub and Google can see the device's IP address.</li>
 </ul>
 <hr />
 <h2>2. Information We Handle Locally</h2>
@@ -153,7 +154,7 @@
 <li>Auto-lock timeout settings.</li>
 <li>Display theme preferences (Light / Dark mode).</li>
 <li><strong>Biometric Data:</strong></li>
-<li>When enabled, biometric authentication is handled strictly by your Android operating system's secure hardware enclave (<code>Android KeyStore</code> / <code>BiometricPrompt</code>). The application never has access to, receives, or stores your raw biometric data.</li>
+<li>When enabled, biometric authentication is handled strictly by your Android operating system (<code>BiometricPrompt</code>). The application never has access to, receives, or stores your fingerprint or face data. Only a fingerprint or face saved on the device is accepted; the device's screen-lock PIN is not.</li>
 </ol>
 <hr />
 <h2>3. Device Permissions and How They Are Used</h2>
@@ -168,7 +169,7 @@
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>USE_BIOMETRIC / USE_FINGERPRINT</strong></td>
-<td style="text-align: left;">Used solely to authenticate your local device lock via Android <code>BiometricPrompt</code> before unlocking your encrypted identity database.</td>
+<td style="text-align: left;">Used only if you turn on biometric unlock, to ask for your fingerprint or face through Android <code>BiometricPrompt</code>.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>CAMERA</strong></td>
@@ -180,14 +181,16 @@
 </tr>
 </tbody>
 </table>
-<p>ID Card Wallet does not request storage permissions. Photos are chosen with the Android system photo picker, and backup files are opened or shared through the system file picker and share sheet, which grant access only to the file you select. Screenshots and screen recording are blocked by default while the app is open; you can change this in Settings.</p>
+<p>ID Card Wallet does not request storage permissions. Photos are chosen with the Android system photo picker. Backup files are opened, saved, or shared through the system file picker, folder picker, and share sheet, which grant access only to the file or folder you select. Screenshots and screen recording are blocked by default while the app is open; you can change this in Settings.</p>
 <hr />
 <h2>4. Data Security and User Control</h2>
 <ul>
-<li><strong>Encrypted Local Storage:</strong> Your stored documents are kept inside your device's sandboxed internal storage and protected with AES-256 encryption.</li>
-<li><strong>Master Password &amp; Keys:</strong> Your master password or PIN is verified using salted cryptographic hashes. We do not store or transmit your master password.</li>
-<li><strong>Data Export &amp; Backups:</strong> You can generate and export encrypted backup files at any time from the app's settings.</li>
-<li><strong>Complete Data Deletion:</strong> You have complete autonomy over your data. You may delete individual identity entries, delete scanned attachments, or wipe the entire vault at any time. Uninstalling the app permanently erases the local database, encryption keys, and all stored data from your device.</li>
+<li><strong>Encrypted Local Storage:</strong> Your data is kept inside your device's sandboxed internal storage and protected as described in Section 1. A photo you take or choose is held unencrypted in the app's private cache until you save or discard the document, and is then deleted.</li>
+<li><strong>Clipboard:</strong> When you copy a number, it is placed on the Android clipboard so that you can paste it into another app, marked as sensitive, and cleared after about 30 seconds. Until then, the app you are using can read it.</li>
+<li><strong>Sharing:</strong> Nothing is shared unless you choose to. When you share a document's details or a backup, Android passes them to the app you pick, and that app's own privacy policy applies. Details you share as text are not encrypted.</li>
+<li><strong>PIN &amp; Keys:</strong> We do not store or transmit your PIN. The app uses it, with a random salt, to make the key that unlocks the vault. There is no PIN reset: if you forget it, nobody can open the vault, including us.</li>
+<li><strong>Data Export &amp; Backups:</strong> You can export a backup file at any time from the app's settings. It contains all profiles, documents, and scans, and is encrypted with a password you choose. Where you keep it is up to you; deleting data in the app does not delete backup files you exported.</li>
+<li><strong>Complete Data Deletion:</strong> You may delete individual documents, scans, or profiles, or wipe the entire vault at any time. Uninstalling the app permanently erases the local database, encryption keys, and all stored data from your device.</li>
 </ul>
 <hr />
 <h2>5. Children's Privacy</h2>
@@ -213,7 +216,7 @@
 </ul>
 
     <footer>
-      &copy; 2026 k-Tech Innovation. All rights reserved.
+      &copy; 2027 k-Tech Innovation. All rights reserved.
     </footer>
   </div>
 </body>

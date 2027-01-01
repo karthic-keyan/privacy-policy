@@ -1,6 +1,6 @@
 # Privacy Policy for ID Card Wallet
 
-**Last Updated:** November 28, 2026  
+**Last Updated:** January 1, 2027  
 **Effective Date:** October 19, 2026  
 **Application Name:** ID Card Wallet — Offline Encrypted Identity Storage  
 **Package Name / Application ID:** `com.id_vault.app`  
@@ -19,12 +19,13 @@ Welcome to **ID Card Wallet ("we", "our", or "us")**, published by **k-Tech Inno
 ## 1. Summary: Offline, Encrypted & Zero Data Collection
 
 - **Zero Data Collection:** We do not collect, transmit, store, sell, or share any personal, identity, document, or biometric information.
-- **Offline Storage:** All stored identities, credentials, scanned documents, and notes reside strictly on your local device in an encrypted SQLite database and secure hardware keychain.
-- **Client-Side Hardware Encryption:** Sensitive keys and credentials are encrypted using AES-256 and Android Secure KeyStore (`expo-secure-store`). Decryption keys never leave your device.
+- **Offline Storage:** Everything you enter, including scanned documents and notes, is stored only on your device, in the app's private storage. Android's cloud backup is turned off for the app's data.
+- **On-Device Encryption:** Scans, document numbers, notes, extra fields, phone numbers, and medical notes are encrypted with AES-256-GCM. The encryption key is itself encrypted with a key made from your PIN and kept with the help of the Android Keystore (`expo-secure-store`). It never leaves your device, except inside a backup file that you export yourself, where your backup password protects it.
+- **What Is Not Encrypted Separately:** Document titles, types, dates, issuing authority, tags, profile names, dates of birth, blood group, the emergency contact's name, the last 4 digits of a document number, and the security log (which mentions document titles) are kept in the app's private storage without this extra encryption. Other apps cannot read that storage, and the app shows none of it until you unlock the vault.
 - **No Third-Party Advertising:** ID Card Wallet is 100% ad-free. We do not integrate advertising SDKs, tracking pixels, or data brokers.
 - **No Third-Party Analytics:** We do not run third-party telemetry, behavior tracking, or user surveillance frameworks (no Google Analytics, Firebase, or Facebook SDK).
 - **No Cloud Account Required:** You can use all features of ID Card Wallet without registering an account, providing an email, or connecting to any cloud server.
-- **Update Check Only:** The only network request the app makes is a check for a newer app version. It downloads a small public version file from GitHub (and, as a fallback, the public Google Play listing page). No vault data, identifiers, or analytics are sent with this request.
+- **Update Check Only:** The only network request the app makes by itself is a check for a newer app version, at most about once a day. It downloads a small public version file from GitHub (and, as a fallback, the public Google Play listing page). No vault data, identifiers, or analytics are sent with this request; as with any web request, GitHub and Google can see the device's IP address.
 
 ---
 
@@ -41,7 +42,7 @@ All data processing and storage occur exclusively on your physical device:
    - Auto-lock timeout settings.
    - Display theme preferences (Light / Dark mode).
 3. **Biometric Data:**
-   - When enabled, biometric authentication is handled strictly by your Android operating system's secure hardware enclave (`Android KeyStore` / `BiometricPrompt`). The application never has access to, receives, or stores your raw biometric data.
+   - When enabled, biometric authentication is handled strictly by your Android operating system (`BiometricPrompt`). The application never has access to, receives, or stores your fingerprint or face data. Only a fingerprint or face saved on the device is accepted; the device's screen-lock PIN is not.
 
 ---
 
@@ -51,20 +52,22 @@ ID Card Wallet requests minimal device permissions strictly necessary for local,
 
 | Permission | Purpose |
 | :--- | :--- |
-| **USE_BIOMETRIC / USE_FINGERPRINT** | Used solely to authenticate your local device lock via Android `BiometricPrompt` before unlocking your encrypted identity database. |
+| **USE_BIOMETRIC / USE_FINGERPRINT** | Used only if you turn on biometric unlock, to ask for your fingerprint or face through Android `BiometricPrompt`. |
 | **CAMERA** | Used strictly when you choose to photograph an ID card, document, or passport to store an encrypted image scan directly inside your local vault. No photos or camera feeds are ever sent over the network. |
 | **INTERNET** | Used only to check whether a newer version of the app is available (see Section 1). Your documents, profiles, and keys are never sent over the network. |
 
-ID Card Wallet does not request storage permissions. Photos are chosen with the Android system photo picker, and backup files are opened or shared through the system file picker and share sheet, which grant access only to the file you select. Screenshots and screen recording are blocked by default while the app is open; you can change this in Settings.
+ID Card Wallet does not request storage permissions. Photos are chosen with the Android system photo picker. Backup files are opened, saved, or shared through the system file picker, folder picker, and share sheet, which grant access only to the file or folder you select. Screenshots and screen recording are blocked by default while the app is open; you can change this in Settings.
 
 ---
 
 ## 4. Data Security and User Control
 
-- **Encrypted Local Storage:** Your stored documents are kept inside your device's sandboxed internal storage and protected with AES-256 encryption.
-- **Master Password & Keys:** Your master password or PIN is verified using salted cryptographic hashes. We do not store or transmit your master password.
-- **Data Export & Backups:** You can generate and export encrypted backup files at any time from the app's settings.
-- **Complete Data Deletion:** You have complete autonomy over your data. You may delete individual identity entries, delete scanned attachments, or wipe the entire vault at any time. Uninstalling the app permanently erases the local database, encryption keys, and all stored data from your device.
+- **Encrypted Local Storage:** Your data is kept inside your device's sandboxed internal storage and protected as described in Section 1. A photo you take or choose is held unencrypted in the app's private cache until you save or discard the document, and is then deleted.
+- **Clipboard:** When you copy a number, it is placed on the Android clipboard so that you can paste it into another app, marked as sensitive, and cleared after about 30 seconds. Until then, the app you are using can read it.
+- **Sharing:** Nothing is shared unless you choose to. When you share a document's details or a backup, Android passes them to the app you pick, and that app's own privacy policy applies. Details you share as text are not encrypted.
+- **PIN & Keys:** We do not store or transmit your PIN. The app uses it, with a random salt, to make the key that unlocks the vault. There is no PIN reset: if you forget it, nobody can open the vault, including us.
+- **Data Export & Backups:** You can export a backup file at any time from the app's settings. It contains all profiles, documents, and scans, and is encrypted with a password you choose. Where you keep it is up to you; deleting data in the app does not delete backup files you exported.
+- **Complete Data Deletion:** You may delete individual documents, scans, or profiles, or wipe the entire vault at any time. Uninstalling the app permanently erases the local database, encryption keys, and all stored data from your device.
 
 ---
 
