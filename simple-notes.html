@@ -100,7 +100,7 @@
     <a href="./" class="back-nav">&larr; Back to all policies</a>
     <span class="badge">Offline &bull; Ad-Free &bull; Encrypted</span>
     <h1>Privacy Policy</h1>
-    <div class="date">Last updated: December 25, 2026 &bull; Quick Notes (<code>com.quick_notes.app</code>) &bull; Published by ktechinnovation</div>
+    <div class="date">Last updated: January 1, 2027 &bull; Quick Notes (<code>com.quick_notes.app</code>) &bull; Published by ktechinnovation</div>
 
     <div class="highlight-card">
       <h3>Your notes stay on your phone</h3>
@@ -137,7 +137,7 @@
     <p>All features work fully offline. The app makes one optional network request: an <strong>update check</strong> that downloads a small public version file from GitHub Pages (or, if that fails, reads the app's public Google Play page) to tell you when a newer version is available. No notes or personal data are sent. If your device is offline, the check is simply skipped.</p>
 
     <h2>7. Backups, exports and sharing</h2>
-    <p>Backups are created only when you choose <strong>Export Backup</strong>. The app opens the Android share sheet and you decide where the file goes. You can protect a backup with a password: the file is then encrypted with AES-256, and the password is never stored. A backup without a password can be read by anyone who has the file. Photos are not included in backups. <strong>Restore from Backup</strong> reads a file you pick and merges it into your notes. Sharing a single note sends its text only to the app you choose. We never receive any of these files.</p>
+    <p>Backups are created only when you choose <strong>Save Backup to Phone</strong> or <strong>Share Backup</strong>. You decide where the file goes: a folder you pick, or an app you choose in the Android share sheet. You can protect a backup with a password: the file is then encrypted with AES-256, and the password is never stored. A backup without a password can be read by anyone who has the file. If App Lock is on, making any backup needs your PIN or fingerprint. Photos are not included in backups. <strong>Restore from Backup</strong> reads a file you pick and merges it into your notes. Sharing a single note sends its text only to the app you choose. We never receive any of these files.</p>
 
     <h2>8. Data deletion</h2>
     <p>You can delete notes, empty the trash, or remove tags within the app. Uninstalling the app, or clearing its storage in Android settings, permanently erases the encrypted database, its key and all attached photos from your device. Because we hold no copy, there is nothing for us to delete on our side.</p>
@@ -151,6 +151,7 @@
         <tr><th>Permission</th><th>Why</th></tr>
         <tr><td>Biometrics (USE_BIOMETRIC, USE_FINGERPRINT)</td><td>Optional fingerprint unlock for the app and locked notes.</td></tr>
         <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Showing the reminders you set on notes.</td></tr>
+        <tr><td>Alarms &amp; reminders (SCHEDULE_EXACT_ALARM)</td><td>Optional. Showing reminders at the exact time you chose.</td></tr>
         <tr><td>Run at startup (RECEIVE_BOOT_COMPLETED), WAKE_LOCK</td><td>Re-scheduling and delivering your reminders after the phone restarts.</td></tr>
         <tr><td>Vibrate</td><td>Haptic feedback and reminder alerts.</td></tr>
         <tr><td>Internet, network state</td><td>Only for the optional update check.</td></tr>
