@@ -1,6 +1,6 @@
 # Privacy Policy for Expense Tracker
 
-**Last Updated:** September 27, 2026  
+**Last Updated:** January 2, 2027  
 **Effective Date:** September 27, 2026  
 **Application Name:** Expense Tracker  
 **Package Name / Application ID:** `com.Ledgely.app`  
@@ -41,6 +41,8 @@ All processing and storage occur exclusively on your local device:
    - Privacy Mode toggles and security configurations.
 3. **Biometric Data:**
    - If enabled, biometric authentication (fingerprint or facial recognition) is handled strictly by your Android operating system's secure hardware enclave (`Android KeyStore` / `BiometricPrompt`). The app never has access to, nor does it store, raw biometric data.
+4. **App Lock PIN and backup:**
+   - If you set a 4-digit PIN, it is kept encrypted on your phone. We never receive it and can't recover it. From version 1.0.18, Android backup is turned off for the app, so your records are not copied to your Google account.
 
 ---
 
@@ -50,16 +52,16 @@ Expense Tracker requests minimal device permissions strictly necessary for user-
 
 | Permission | Purpose |
 | :--- | :--- |
-| **POST_NOTIFICATIONS** | Used solely on Android 13+ to deliver local, device-scheduled reminders for monthly budgets or upcoming subscription renewals. No remote push notifications or marketing messages are ever sent. |
+| **POST_NOTIFICATIONS** | Used only for the daily reminder to log your expenses, which is off until you turn it on in Settings. It is scheduled on your phone. No remote push notifications or marketing messages are ever sent. |
 | **USE_BIOMETRIC / USE_FINGERPRINT** | Used solely to authenticate your local device lock via Android `BiometricPrompt` before granting access to your expense database. |
-| **READ_EXTERNAL_STORAGE / WRITE_EXTERNAL_STORAGE** (Legacy) | Used only when you explicitly trigger an export (e.g. exporting transactions to a CSV file) or import a backup file that you manually select. |
+| **READ_EXTERNAL_STORAGE / WRITE_EXTERNAL_STORAGE** (Legacy) | Used only when you export your data to a JSON backup file or import a backup file that you pick. The backup file is not encrypted, so keep it somewhere safe. |
 
 ---
 
 ## 4. Data Security and User Control
 
 - **Local Storage:** Your database is housed in your device's sandboxed internal storage (`expense.db`), shielded from other apps by the Android operating system sandbox.
-- **Data Export:** You can export your data to CSV format at any time from Settings > Data Management.
+- **Data Export:** You can export all your data to a JSON backup file, or erase everything, at any time from Settings > Data Management.
 - **Data Deletion:** You have complete autonomy over your data. You may delete individual transactions, wipe categories, or permanently erase the entire database from the Settings screen. Uninstalling the application completely deletes the local database and all associated preferences from your device.
 
 ---

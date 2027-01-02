@@ -167,7 +167,7 @@
     <a href="/" class="back-nav">&larr; Back to all policies</a>
     <span class="badge">Works Offline &bull; Ad-Free</span>
     <h1>Privacy Policy</h1>
-    <div class="date">Last updated: December 6, 2026 &bull; <strong>Expense Tracker</strong> (<code>com.Ledgely.app</code>) &bull; Published by <strong>k-Tech Innovation</strong></div>
+    <div class="date">Last updated: January 2, 2027 &bull; <strong>Expense Tracker</strong> (<code>com.Ledgely.app</code>) &bull; Published by <strong>k-Tech Innovation</strong></div>
 
     <!-- Google Play Store Listing & Entity Identifiers Table -->
     <table class="identity-table">
@@ -225,6 +225,8 @@
       <li><strong>Subscriptions & Bills:</strong> Service names, recurring frequencies, due dates, and billing amounts.</li>
       <li><strong>Investment Portfolio:</strong> Asset names (stocks, mutual funds, gold, crypto, real estate), invested values, and current manual valuations.</li>
       <li><strong>App Preferences:</strong> Selected currency symbol/code (USD, EUR, GBP, INR, JPY, etc.) and visual theme mode (System Default, Light, Dark).</li>
+      <li><strong>App Lock PIN:</strong> If you set one, your 4-digit PIN is kept encrypted on your phone. We never receive it and can&rsquo;t recover it. While a PIN is set, the app&rsquo;s content is hidden in the recent apps list on Android 13 and newer.</li>
+      <li><strong>No cloud backup:</strong> From version 1.0.18, Android backup is turned off for the app, so your records are not copied to your Google account.</li>
       <li><strong>AI Summaries:</strong> Spending summaries you generate with the optional on-device AI (Section 5).</li>
     </ul>
 
@@ -239,7 +241,7 @@
       <tbody>
         <tr>
           <td><strong>POST_NOTIFICATIONS</strong></td>
-          <td>Used exclusively on Android 13+ to deliver scheduled local device reminders for bill renewals and monthly budget thresholds. No remote push notifications or marketing alerts are ever used.</td>
+          <td>Used only for the daily reminder to log your expenses, which is off until you turn it on in Settings. The reminder is scheduled on your phone. No remote push notifications or marketing alerts are ever used.</td>
         </tr>
         <tr>
           <td><strong>USE_BIOMETRIC / USE_FINGERPRINT</strong></td>
@@ -247,7 +249,7 @@
         </tr>
         <tr>
           <td><strong>STORAGE ACCESS</strong></td>
-          <td>Used exclusively when you explicitly export transactions to CSV/JSON files or import a local backup file that you manually select.</td>
+          <td>The app has no general access to your files. It creates a JSON backup file when you export your data, and reads a backup file only when you pick one. The backup file is not encrypted, so keep it somewhere safe.</td>
         </tr>
         <tr>
           <td><strong>INTERNET</strong></td>
@@ -273,7 +275,7 @@
         <tr><th>Connection</th><th>When</th><th>What is sent</th></tr>
       </thead>
       <tbody>
-        <tr><td>Update check: a small version file from our GitHub Pages site (<code>karthic-keyan.github.io/privacy-policy/app-versions.json</code>, with a copy on <code>raw.githubusercontent.com</code>), and sometimes the app&rsquo;s public Google Play page</td><td>When you open the app</td><td>A standard web request. No personal or app data is included.</td></tr>
+        <tr><td>Update check: a small version file from our GitHub Pages site (<code>karthic-keyan.github.io/privacy-policy/app-versions.json</code>, with a copy on <code>raw.githubusercontent.com</code>), and sometimes the app&rsquo;s public Google Play page</td><td>At most once a day, when you open the app</td><td>A standard web request. No personal or app data is included.</td></tr>
         <tr><td>AI model download from GitHub (optional)</td><td>Only after you tap download</td><td>A standard download request. No personal or app data is included.</td></tr>
       </tbody>
     </table>
@@ -291,7 +293,7 @@
     <p>You maintain full ownership and control of your data at all times:</p>
     <ul>
       <li><strong>In-App Deletion:</strong> You can edit or permanently delete individual transactions, categories, budgets, and subscriptions directly within the app.</li>
-      <li><strong>Data Export:</strong> You can export your full transaction records to CSV format at any time from Settings &gt; Data Management.</li>
+      <li><strong>Data Export:</strong> You can export all your data to a JSON backup file, or erase everything, at any time from Settings &gt; Data Management.</li>
       <li><strong>Complete Erasure:</strong> Clearing the application's storage in your device settings (<strong>Settings &gt; Apps &gt; Expense Tracker &gt; Storage &gt; Clear Storage/Data</strong>) or uninstalling the app permanently erases all local database records from your device immediately.</li>
     </ul>
 
