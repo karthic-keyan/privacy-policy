@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2027-01-02",
   "apps": {
     "com.dailybite.app": {
       "minVersion": "1.0.0",
@@ -43,11 +43,11 @@
       "minVersionCode": 1,
       "forceUpdate": false,
       "appName": "Apex Folio",
-      "latestVersion": "1.0.11",
-      "latestVersionCode": 12,
+      "latestVersion": "1.0.12",
+      "latestVersionCode": 13,
       "title": "Apex Folio Update Available",
       "message": "A new version of Apex Folio is available on Google Play. Update now for the latest features and improvements!",
-      "releaseNotes": "• The backup button now says \"Export JSON Backup\"\n• The backup file is not encrypted, so keep it somewhere safe",
+      "releaseNotes": "• Edit and delete goals, SIPs, holdings and single transactions\n• Same-day sales are counted, and you can't sell more than you hold\n• Safer PIN, and your portfolio is hidden in recent apps\n• Correct one-day price changes and SIP dates",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.apexfolio.app"
     },
     "com.karthikeyanr.quickdice": {
