@@ -43,11 +43,11 @@
       "minVersionCode": 1,
       "forceUpdate": false,
       "appName": "Apex Folio",
-      "latestVersion": "1.0.12",
-      "latestVersionCode": 13,
+      "latestVersion": "1.0.13",
+      "latestVersionCode": 14,
       "title": "Apex Folio Update Available",
       "message": "A new version of Apex Folio is available on Google Play. Update now for the latest features and improvements!",
-      "releaseNotes": "• Edit and delete goals, SIPs, holdings and single transactions\n• Same-day sales are counted, and you can't sell more than you hold\n• Safer PIN, and your portfolio is hidden in recent apps\n• Correct one-day price changes and SIP dates",
+      "releaseNotes": "• Read the privacy policy from the app: open Tools and scroll down to About\n• The app looks for updates at most once a day",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.apexfolio.app"
     },
     "com.karthikeyanr.quickdice": {
